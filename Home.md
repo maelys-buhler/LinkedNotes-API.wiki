@@ -2,6 +2,8 @@ Welcome to the LinkedNotes-API wiki!
 
 List of routes:
 
+Routes marked with /* must contains api key in X-API-KEY in header of request
+
 - /links/
     - \* GET / : get all links between notes accessibles to the user
     - \* GET /{id} : get link if accessible to the user
